@@ -24,7 +24,7 @@ You will now receive email notifications when new beta software updates are anno
 
 ### Product Firmware
 
-Fill in this form to request access to the beta-channel: [https://forms.gle/jQrbohwn1rn2sVKY9](https://forms.gle/jQrbohwn1rn2sVKY9). Once you have been added you will receive an e-mail with confirmation. You can reply to this e-mail to unenroll the beta-channel.
+You can request beta access via [our helpdesk](https://helpdesk.homewizard.com/). Just send us a message and we will add you to the programme as soon as possible!
 
 ### iOS & Android Beta
 
